@@ -1,0 +1,434 @@
+{
+ "key": "6935809f",
+ "stars": 2,
+ "contributions": 264,
+ "repos": 27,
+ "followers": 7,
+ "languages": [
+  [
+   "Rust",
+   446495
+  ],
+  [
+   "HTML",
+   398905
+  ],
+  [
+   "TypeScript",
+   347844
+  ],
+  [
+   "Kotlin",
+   236626
+  ],
+  [
+   "Python",
+   198932
+  ],
+  [
+   "PureBasic",
+   88437
+  ],
+  [
+   "JavaScript",
+   60391
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "OneClaw",
+   "url": "https://github.com/Wester4253/OneClaw",
+   "text": "Oneclaw - A fork of PokeClaw",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "android",
+    "assistant",
+    "chatbot"
+   ]
+  },
+  {
+   "name": "lightctl",
+   "url": "https://github.com/Wester4253/lightctl",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Personal-Website",
+   "url": "https://github.com/Wester4253/Personal-Website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Ion",
+   "url": "https://github.com/Wester4253/Ion",
+   "text": "(WIP!) A custom discord client for linux and android that intergrates features from other popular clients/mods",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Suite-Of-Tools",
+   "url": "https://github.com/Wester4253/Suite-Of-Tools",
+   "text": "\"This is a simple, purpose-built suite of tools that I created for my various IT needs.\"",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "OneClaw",
+   "url": "https://github.com/Wester4253/OneClaw",
+   "text": "Oneclaw - A fork of PokeClaw",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "android",
+    "assistant",
+    "chatbot"
+   ]
+  },
+  {
+   "name": "DotterSwapper",
+   "url": "https://github.com/Wester4253/DotterSwapper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "recon-linux",
+   "url": "https://github.com/Wester4253/recon-linux",
+   "text": "OSINT aggregator using publicly available tools and external tools ( optional ) like blackbird, sherlock to give the best result",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "end4-pC-add-features",
+   "url": "https://github.com/Wester4253/end4-pC-add-features",
+   "text": "End4-pC with my custom features i'm working on. will submit a PR when polished enough.",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Cplusplus",
+   "url": "https://github.com/Wester4253/Cplusplus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Ion",
+   "url": "https://github.com/Wester4253/Ion",
+   "text": "(WIP!) A custom discord client for linux and android that intergrates features from other popular clients/mods",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fly-torture-chamber",
+   "url": "https://github.com/Wester4253/fly-torture-chamber",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "smart-room-dasboard",
+   "url": "https://github.com/Wester4253/smart-room-dasboard",
+   "text": "Simple android app + home assistant custom intergration that will act as a smart room dashboard/panel (mainly for todo lists)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "hacs-it.wstr.monster",
+   "url": "https://github.com/Wester4253/hacs-it.wstr.monster",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "it.wstr.monster",
+   "url": "https://github.com/Wester4253/it.wstr.monster",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "alarmbridge-ha",
+   "url": "https://github.com/Wester4253/alarmbridge-ha",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hacs-alarm-card",
+   "url": "https://github.com/Wester4253/hacs-alarm-card",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "hacs-alarm",
+   "url": "https://github.com/Wester4253/hacs-alarm",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "lightctl",
+   "url": "https://github.com/Wester4253/lightctl",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "usbrubberducky-payloads",
+   "url": "https://github.com/Wester4253/usbrubberducky-payloads",
+   "text": "The Official USB Rubber Ducky Payload Repository",
+   "fork": true,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "logput",
+   "url": "https://github.com/Wester4253/logput",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "NoFetch",
+   "url": "https://github.com/Wester4253/NoFetch",
+   "text": "a simple fastfetch clone i made for funzies",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "static-site-maker-tui",
+   "url": "https://github.com/Wester4253/static-site-maker-tui",
+   "text": "simple node.js script that will ask the user for a prompt and then generate a node.js site and webserver then provide a url to it (auto port tunneling coming later maybe)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Personal-Website",
+   "url": "https://github.com/Wester4253/Personal-Website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "jf-bckup",
+   "url": "https://github.com/Wester4253/jf-bckup",
+   "text": "jellyfin backup repo",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "streetpass",
+   "url": "https://github.com/Wester4253/streetpass",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "css-js-test",
+   "url": "https://github.com/Wester4253/css-js-test",
+   "text": "a simple test site that i am doing to learn basic css and js.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "DIMCRABHTBQDUIHAYD100MPHLDYFOGRLAVWJTAWCHDBIPNBAFPYABNBFAGFMASCWLTTHPHKBMSFFULEDSFS",
+   "url": "https://github.com/Wester4253/DIMCRABHTBQDUIHAYD100MPHLDYFOGRLAVWJTAWCHDBIPNBAFPYABNBFAGFMASCWLTTHPHKBMSFFULEDSFS",
+   "text": "driving in my car right after a beer",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "wester4253.github.io",
+   "url": "https://github.com/Wester4253/wester4253.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "iflight32",
+   "url": "https://github.com/Wester4253/iflight32",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Wester4253",
+   "url": "https://github.com/Wester4253/Wester4253",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  }
+ ]
+}
