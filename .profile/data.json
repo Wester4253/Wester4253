@@ -1,5 +1,5 @@
 {
- "key": "ec682b3c",
+ "key": "2014efbd",
  "stars": 2,
  "contributions": 265,
  "repos": 27,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
