@@ -1,5 +1,5 @@
 {
- "key": "2014efbd",
+ "key": "53c1b43e",
  "stars": 2,
  "contributions": 265,
  "repos": 27,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
